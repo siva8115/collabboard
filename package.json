@@ -1,0 +1,10 @@
+{
+  "name": "collabboard",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Two-developer GitHub collaboration practice project",
+  "scripts": {
+    "test": "node --test",
+    "serve": "node scripts/serve.js"
+  }
+}
